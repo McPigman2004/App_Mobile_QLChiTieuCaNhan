@@ -1,0 +1,153 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- Thêm loại chi tiêu -->
+    <string name="them_loaichitieu">Thêm loại chi tiêu mới</string>
+    <string name="them_loaichitieu_type">Loại chi tiêu</string>
+    <string name="them_loaichitieu_mota">Mô tả chi tiêu</string>
+
+    <!-- Main Activity -->
+    <string name="add_expense">Add Expense</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="this_month">This Month</string>
+    <string name="expenses">Expenses</string>
+    <string name="income">Income</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="view_all">View All</string>
+    <string name="no_transactions">No transactions yet</string>
+    <string name="add_first_transaction">Add your first transaction to get started</string>
+
+    <!-- Add/Edit Expense -->
+    <string name="edit_expense">Edit Expense</string>
+    <string name="cancel">Thoát</string>
+    <string name="delete">Delete</string>
+    <string name="enter_amount">Enter amount</string>
+    <string name="enter_description">Enter description</string>
+    <string name="select_category">Select category</string>
+    <string name="select_date">Select date</string>
+
+    <!-- Categories -->
+    <string name="food">Food</string>
+    <string name="transport">Transport</string>
+    <string name="entertainment">Entertainment</string>
+    <string name="shopping">Shopping</string>
+    <string name="health">Health</string>
+    <string name="education">Education</string>
+    <string name="bills">Bills</string>
+    <string name="other">Other</string>
+    <string name="salary">Salary</string>
+    <string name="freelance">Freelance</string>
+    <string name="investment">Investment</string>
+    <string name="gift">Gift</string>
+
+    <!-- Statistics -->
+    <string name="statistics">Statistics</string>
+    <string name="monthly_summary">Monthly Summary</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="spending_trend">Spending Trend</string>
+    <string name="this_week">This Week</string>
+    <string name="this_year">This Year</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="transactions">Transactions</string>
+    <string name="stats">Statistics</string>
+    <string name="settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="currency">Currency</string>
+    <string name="language">Language</string>
+    <string name="export_data">Export Data</string>
+    <string name="about">About</string>
+
+    <!-- Add Expense -->
+    <string name="add_new_expense">Thêm chi tiêu mới</string>
+    <string name="amount">Số tiền</string>
+    <string name="description">Mô tả</string>
+    <string name="category">Danh mục</string>
+    <string name="date">Ngày</string>
+    <string name="type">Loại</string>
+    <string name="expense">Chi tiêu</string>
+    <string name="income_type">Thu nhập</string>
+    <string name="save">Lưu</string>
+    <string name="arrow">Mũi tên</string>
+
+    <!-- Messages -->
+    <string name="expense_added">Expense added successfully</string>
+    <string name="expense_updated">Expense updated successfully</string>
+    <string name="expense_deleted">Expense deleted successfully</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="invalid_amount">Please enter a valid amount</string>
+
+    <!-- Date Format -->
+    <string name="date_format">MMM dd, yyyy</string>
+    <string name="time_format">HH:mm</string>
+
+    <!-- Currency -->
+    <string name="currency_symbol">$</string>
+    <string name="vnd_currency">₫</string>
+
+    <!-- Login/Register -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="version">Version 1.0.0</string>
+    <string name="create_account">Create Account</string>
+    <string name="sign_up_to_get_started">Sign up to get started</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="terms_and_conditions">I agree to the Terms and Conditions</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="profile_security">Hồ sơ &amp; bảo mật</string>
+    <string name="backup_sync">Sao lưu &amp; đồng bộ</string>
+    <string name="currency_settings">Tiền tệ</string>
+    <string name="categories">Danh mục</string>
+    <string name="about_app">Thông tin ứng dụng</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="backup">Sao lưu</string>
+    <string name="sync">Đồng bộ</string>
+    <string name="logout_action">Đăng xuất</string>
+
+    <!-- Settings -->
+    <string name="profile_settings">Hồ sơ</string>
+    <string name="security_settings">Bảo mật</string>
+    <string name="options_settings">Tùy chọn</string>
+    <string name="data_management">Quản lý dữ liệu</string>
+    <string name="session_account">PHIÊN &amp; TÀI KHOẢN</string>
+    <string name="change_password">Đổi mật khẩu</string>
+    <string name="pin_code">Mã PIN</string>
+    <string name="fingerprint">Vân tay</string>
+    <string name="date_format_settings">Định dạng ngày</string>
+    <string name="theme">Chủ đề</string>
+    <string name="export_data_settings">Xuất dữ liệu</string>
+    <string name="delete_account">Xóa tài khoản</string>
+    <string name="sign_out">Đăng xuất</string>
+
+    <!-- Statistics -->
+    <string name="weekly_stats">Tuần</string>
+    <string name="monthly_stats">Tháng</string>
+    <string name="yearly_stats">Năm</string>
+    <string name="average_daily">Trung bình ngày</string>
+    <string name="average_weekly">Trung bình tuần</string>
+    <string name="average_monthly">Trung bình tháng</string>
+    <string name="total_spending">Tổng chi tiêu</string>
+    <string name="total_income">Tổng thu nhập</string>
+    <string name="balance">Số dư</string>
+    <string name="spending_by_category">Chi tiêu theo danh mục</string>
+    <string name="top_categories">Danh mục hàng đầu</string>
+    <string name="trend_analysis">Phân tích xu hướng</string>
+
+    <!-- Common -->
+    <string name="search">Tìm kiếm</string>
+    <string name="notifications">Thông báo</string>
+    <string name="chevron_right">Chevron Right</string>
+    <string name="more_options">More Options</string>
+</resources>
